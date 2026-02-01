@@ -1,0 +1,7 @@
+{
+  "name": "PassPortify OCR",
+  "description": "A professional AI-powered passport OCR and data extraction system for high-accuracy document processing and identity management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
